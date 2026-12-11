@@ -8,6 +8,7 @@ A personal collection of **Agent Skills** and **MCP (Model Context Protocol) ser
 agent-tools/
 ├── README.md
 └── skills/
+    ├── github-cli/      # 2 official skills from cli/cli (gh, gh-skill)
     └── pstack/          # 59 skills from the pstack collection
 └── mcp/                 # (Planned) MCP server configs, notes, and integrations
 ```
@@ -15,6 +16,15 @@ agent-tools/
 ---
 
 ## Skills
+
+### `github-cli` (`skills/github-cli/`)
+
+Official skills from [`cli/cli`](https://github.com/cli/cli) (`v2.106.0`) installed with `gh skill`:
+
+| Skill | Description |
+| --- | --- |
+| [`gh`](skills/github-cli/gh/SKILL.md) | Patterns for invoking the GitHub CLI (`gh`) from agents (structured output, pagination, repo targeting, search vs list, `gh api` fallback). |
+| [`gh-skill`](skills/github-cli/gh-skill/SKILL.md) | Manage Agent Skills with `gh skill` (search, preview, install, update, and publish). |
 
 ### `pstack` (`skills/pstack/`)
 
